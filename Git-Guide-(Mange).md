@@ -52,7 +52,7 @@ After:
 Use `git status` if a merge conflict error has occurred. The status will tell you what kind of conflict you’ve created. 
 
 ### Edit collision
-Edit collision emerge when there have been multiple changes in the same part of a file by different users. Then Git can’t auto merge them. 
+An edit collision occur when there have been multiple changes in the same part of a file by different users. Then Git can’t auto merge them. 
 If you get the following status when using `git status` you got an edit collision.
 
     On branch <branch>
