@@ -1,6 +1,6 @@
 **Note:** This will later be merged with Magnus Git Guide.  
 
-## Changes
+## Viewing Changes
 Viewing changes (also known as **diffs**) are done with the `git diff` command.
 
 #### Since last commit
@@ -30,3 +30,6 @@ For example if the current branch is `master` and you want to merge the changes 
           /         \           
      D---E---F---G---H master   
 
+
+## External Resources
+ - [Learn Git Branching](https://pcottle.github.io/learnGitBranching/), highly recommended!
