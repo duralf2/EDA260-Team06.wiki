@@ -1,7 +1,9 @@
-# Undoing commits
+## Undoing commits
 
-The two most common types of undoing commits in git are by using the commands reset and revert. 
-git reset will move a branch backwards in time, with the behavior of the commit never happened in the first place. But it only works locally.
+The most common types of undoing commits in git are by using the commands reset and revert.
+
+### git reset (local branches)
+git reset reverts a branch backwards, with the behavior of the commit never happened in the first place.
 
 Before:
 
@@ -18,8 +20,9 @@ After:
 `git reset HEAD~1` or `git reset HEAD^` will move the selected branch backwards one commit.
 `git reset` works wonders when working with local branches, but it doesn’t work for remote branches being used by others.
 
-To be able to reverse changes and share them we use `git revert`. 
-`git revert HEAD` reverts the code of the branch one step and then commits the reversed change, meaning it commits a version of the old changes on the existing branch.
+### git revert (remote branches)
+git revert is used when you want to revert a remote branch.
+`git revert HEAD` reverts the branch backwards and then commits the reversed change, meaning it commits a version of the old changes on the existing branch.
 
 Before:
 
