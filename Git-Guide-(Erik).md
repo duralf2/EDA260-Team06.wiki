@@ -9,6 +9,9 @@ The command for this is simply `git diff`. If some of your changes are staged (s
 #### Between two branches
 If your changes are staged (see `git status`) then wont see the changes unless you instead use `git diff HEAD`.
 
+## Stashing Changes
+Sometimes you want to stash away your changes temporarily without making a commit, such as when you want to do a `git pull` to get someone else's code you need to complete your commit. This can be done by executing `git stash`, saving your changes to the stash, followed by what you want to do (such as `git pull`) and finally `git stash pop` to get your changes back. Conflicts may arise if git fails to auto-merge, these conflicts are resolved in the same way as normal merge-conflicts.
+
 ## Branches
 
 #### How to create a branch
